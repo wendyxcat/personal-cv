@@ -143,7 +143,7 @@
 
                     <!-- Right Column: Standard 16:9 Video Player -->
                     <div class="col-lg-6">
-                      <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm border bg-dark">
+                      <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm border" style="background-color: #F6F4EE;">
                         <video controls preload="metadata" poster="Assets/IMG/SeasonFlow.png">
                           <source src="Assets/IMG/SeasonFlow.mp4" type="video/mp4">
                           Unable to play my project presentation video in this browser.
@@ -605,26 +605,23 @@
                         <p class="mb-2">
                           Tracked <strong>Evergreen Rosemary Chicken</strong> ($4.25 unit cost / $9.49 menu price) from GFS Milton cold-chain logistics (37.74 km) to zero-waste composting at PJ’s Restaurant—a service-blueprinting discipline that directly informs my end-to-end UX workflows.
                         </p>
-                        <!-- 3-Page Life Cycle Analysis Gallery -->
-                        <div class="row g-2 mt-2">
-                          <div class="col-4">
-                            <figure class="m-0 rounded-2 overflow-hidden border bg-white">
-                              <img src="Assets/IMG/LCA_Page1.jpg" class="w-100" style="height: 115px; object-fit: cover; object-position: top;" alt="Chicken Life Cycle Page 1: Production and Processing">
-                              <figcaption class="text-center text-muted py-1" style="font-size: 0.68rem;">01 · Origin &amp; Cost</figcaption>
-                            </figure>
-                          </div>
-                          <div class="col-4">
-                            <figure class="m-0 rounded-2 overflow-hidden border bg-white">
-                              <img src="Assets/IMG/LCA_Page2.jpg" class="w-100" style="height: 115px; object-fit: cover; object-position: top;" alt="Chicken Life Cycle Page 2: GFS Logistics and Storage">
-                              <figcaption class="text-center text-muted py-1" style="font-size: 0.68rem;">02 · Cold Chain</figcaption>
-                            </figure>
-                          </div>
-                          <div class="col-4">
-                            <figure class="m-0 rounded-2 overflow-hidden border bg-white">
-                              <img src="Assets/IMG/LCA_Page3.jpg" class="w-100" style="height: 115px; object-fit: cover; object-position: top;" alt="Chicken Life Cycle Page 3: Cooking and Zero-Waste">
-                              <figcaption class="text-center text-muted py-1" style="font-size: 0.68rem;">03 · Prep &amp; Waste</figcaption>
-                            </figure>
-                          </div>
+                        <!-- 3-Page Life Cycle Analysis Gallery (Full-Width Stacked) -->
+                        <div class="d-flex flex-column gap-3 mt-3">
+                          <figure class="m-0 rounded-2 overflow-hidden border bg-white shadow-sm">
+                            <img src="Assets/IMG/LCA_Page1.jpg" class="w-100 h-auto d-block" alt="Chicken Life Cycle Page 1: Production and Processing">
+                            <figcaption class="text-center text-muted py-2 bg-light border-top small">01 · Origin, Production &amp; Cost ($4.25 Unit / $9.49 Menu)</figcaption>
+                          </figure>
+
+                          <figure class="m-0 rounded-2 overflow-hidden border bg-white shadow-sm">
+                            <img src="Assets/IMG/LCA_Page2.jpg" class="w-100 h-auto d-block" alt="Chicken Life Cycle Page 2: GFS Logistics and Storage">
+                            <figcaption class="text-center text-muted py-2 bg-light border-top small">02 · GFS Cold-Chain Logistics (37.74 km) &amp; Storage</figcaption>
+                          </figure>
+
+                          <figure class="m-0 rounded-2 overflow-hidden border bg-white shadow-sm">
+                            <img src="Assets/IMG/LCA_Page3.jpg" class="w-100 h-auto d-block" alt="Chicken Life Cycle Page 3: Cooking and Zero-Waste">
+                            <figcaption class="text-center text-muted py-2 bg-light border-top small">03 · Cooking Prep &amp; Zero-Waste Composting</figcaption>
+                          </figure>
+                        </div>
                         </div>
                       </div>
                     </div>
